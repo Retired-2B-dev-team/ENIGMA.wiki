@@ -3,6 +3,7 @@
 ## Table of contents:
 1. [namespaces](#Namespaces)
 2. [constants](#Constants)
+3. [classes](#Classes)
 
 ********************
 ## Namespaces:
@@ -27,3 +28,5 @@
 
 ********************
 ## Classes:
+
+********************
