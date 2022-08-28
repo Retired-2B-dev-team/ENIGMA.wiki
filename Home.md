@@ -1,5 +1,5 @@
 Welcome to the **ENIGMA** wiki!
-This project is about encryption machine called ENIGMA commonly used in XX century by German army.
+This project is about an encryption machine called ENIGMA commonly used in the XX century by the German army.
 
 ***
 
